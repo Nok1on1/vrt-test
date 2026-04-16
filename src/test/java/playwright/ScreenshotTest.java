@@ -1,8 +1,9 @@
+package playwright;
+
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserType.LaunchOptions;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
-import com.microsoft.playwright.options.LoadState;
 import ge.tbc.testautomation.VRTeasy;
 import ge.tbc.testautomation.client.PlaywrightVRTClient;
 import io.visual_regression_tracker.sdk_java.TestRunStatus;
@@ -27,14 +28,14 @@ public class ScreenshotTest {
 
     page.navigate("https://www.tbcbank.ge/");
 
-    page.waitForLoadState(LoadState.NETWORKIDLE);
+    page.waitForTimeout(3000);
 
     vrtEasy = new VRTeasy(new PlaywrightVRTClient(page));
   }
 
   @Test
   public void test1() {
-   vrtEasy.takeScreenshotAndTrack("tbcbank-homepage", TestRunStatus.NEW);
+    vrtEasy.takeScreenshotAndTrack("tbcbank-homepage", TestRunStatus.NEW);
   }
 
 

@@ -1,49 +1,29 @@
+package selenium;
+
 import ge.tbc.testautomation.VRTeasy;
-import ge.tbc.testautomation.client.SeleniumVRTClient;
-import io.visual_regression_tracker.sdk_java.TestRunStatus;
 import java.io.IOException;
-import java.util.HashMap;
-import java.util.Map;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.util.HashMap;
+import java.util.Map;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
-import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
-import org.testng.annotations.Test;
 
-public class PDFDownloadAndTrackSelTest {
+public class BaseTest {
 
   WebDriver driver;
   VRTeasy vrtEasy;
 
   @BeforeClass
-  public void setUp() {
+  public void SelSetUp() {
     ChromeOptions options = buildChromeOptions();
 
     driver = new ChromeDriver(options);
-    driver.get("https://getsamplefiles.com/sample-document-files/pdf");
-
-    vrtEasy = new VRTeasy(new SeleniumVRTClient(driver));
   }
 
-  @Test
-  public void test1() {
-    vrtEasy.downloadAndTrackPDF("bandzeb.pdf",
-        "/html/body/main/main/div/div[2]/div/ul/li[1]/div/div[2]/a[1]", TestRunStatus.NEW);
-  }
-
-  @AfterClass(alwaysRun = true)
-  public void tearDown() {
-    if (vrtEasy != null) {
-      vrtEasy.stopVRT();
-    }
-    if (driver != null) {
-      driver.quit();
-    }
-  }
 
   private ChromeOptions buildChromeOptions() {
     ChromeOptions options = new ChromeOptions();

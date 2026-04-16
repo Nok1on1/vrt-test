@@ -35,17 +35,17 @@
     <dependency>
       <groupId>ge.tbc.testautomation</groupId>
       <artifactId>vrteasy-playwright</artifactId>
-      <version>0.3.2</version>
+      <version>0.3.6</version>
+    </dependency>
+    <dependency>
+      <groupId>ge.tbc.testautomation</groupId>
+      <artifactId>vrteasy-selenium</artifactId>
+      <version>0.3.6</version>
     </dependency>
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
       <artifactId>selenium-java</artifactId>
       <version>4.32.0</version>
-    </dependency>
-    <dependency>
-      <groupId>ge.tbc.testautomation</groupId>
-      <artifactId>vrteasy-selenium</artifactId>
-      <version>0.3.2</version>
     </dependency>
     <dependency>
       <groupId>org.testng</groupId>
