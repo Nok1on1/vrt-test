@@ -35,7 +35,7 @@ public class PDFDownloadAndTrackPWTest {
 
   @Test
   public void test1() {
-    vrtEasy.downloadAndTrackPDF("xpath=/html/body/main/main/div/div[2]/div/ul/li[1]/div/div[2]/a[1]", null);
+    vrtEasy.downloadAndTrackPDF("bandzebi2.pdf","xpath=/html/body/main/main/div/div[2]/div/ul/li[1]/div/div[2]/a[1]", null);
   }
 
 

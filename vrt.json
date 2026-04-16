@@ -3,5 +3,5 @@
   "project": "Default project",
   "apiKey": "DEFAULTUSERAPIKEYTOBECHANGED",
   "branchName": "master",
-  "enableSoftAssert": false
+  "enableSoftAssert": true
 }
